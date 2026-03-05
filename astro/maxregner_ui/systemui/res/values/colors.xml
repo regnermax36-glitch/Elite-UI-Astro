@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- maxregnerOS Primary Colors -->
+    <color name="maxregner_primary">#FF6B73FF</color>
+    <color name="maxregner_primary_dark">#FF4A5AE8</color>
+    <color name="maxregner_accent">#FF00D4AA</color>
+    <color name="maxregner_accent_dark">#FF00B894</color>
+    
+    <!-- Background Colors -->
+    <color name="maxregner_background_light">#FFFFFFFF</color>
+    <color name="maxregner_background_dark">#FF121212</color>
+    <color name="maxregner_surface_light">#FFF5F5F5</color>
+    <color name="maxregner_surface_dark">#FF1E1E1E</color>
+    
+    <!-- Status Bar Colors -->
+    <color name="status_bar_background_maxregner">#FF000000</color>
+    <color name="status_bar_background_maxregner_light">#FFFFFFFF</color>
+    <color name="status_bar_icon_color_maxregner">#FFFFFFFF</color>
+    <color name="status_bar_icon_color_maxregner_light">#FF000000</color>
+    
+    <!-- Notification Panel Colors -->
+    <color name="notification_panel_background_maxregner">#FF1A1A1A</color>
+    <color name="notification_panel_background_maxregner_light">#FFF8F8F8</color>
+    <color name="notification_card_background_maxregner">#FF2A2A2A</color>
+    <color name="notification_card_background_maxregner_light">#FFFFFFFF</color>
+    
+    <!-- Quick Settings Colors -->
+    <color name="qs_tile_background_maxregner">#FF2D2D2D</color>
+    <color name="qs_tile_background_maxregner_light">#FFEEEEEE</color>
+    <color name="qs_tile_background_active_maxregner">#FF6B73FF</color>
+    <color name="qs_tile_icon_color_maxregner">#FFFFFFFF</color>
+    <color name="qs_tile_icon_color_maxregner_light">#FF333333</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary_maxregner">#FFFFFFFF</color>
+    <color name="text_primary_maxregner_light">#FF000000</color>
+    <color name="text_secondary_maxregner">#FFCCCCCC</color>
+    <color name="text_secondary_maxregner_light">#FF666666</color>
+    
+    <!-- Gradient Colors -->
+    <color name="gradient_start_maxregner">#FF6B73FF</color>
+    <color name="gradient_end_maxregner">#FF00D4AA</color>
+    
+    <!-- Animation Colors -->
+    <color name="ripple_color_maxregner">#4D6B73FF</color>
+    <color name="ripple_color_maxregner_light">#4D000000</color>
+    
+    <!-- Special Effects -->
+    <color name="glow_effect_maxregner">#FF6B73FF</color>
+    <color name="shadow_color_maxregner">#33000000</color>
+    
+    <!-- Transparency Levels -->
+    <color name="maxregner_overlay_10">#1A6B73FF</color>
+    <color name="maxregner_overlay_20">#336B73FF</color>
+    <color name="maxregner_overlay_30">#4D6B73FF</color>
+    <color name="maxregner_overlay_50">#806B73FF</color>
+</resources>
