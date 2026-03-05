@@ -23,11 +23,14 @@ export BASH_WARN_ON_NULL=0
 ASTROROM="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 export ASTROROM
 
-ROM_VERSION="2.0.7"
+ROM_VERSION="3.0.0-maxregner"
+ROM_NAME="maxregnerOS"
+ROM_CODENAME="MaxRegner"
+ROM_AUTHOR="regnermax36"
 
 BETA_ASSERT=0
 BETA_OTA_URL=""
-export BETA_ASSERT BETA_OTA_URL
+export BETA_ASSERT BETA_OTA_URL ROM_NAME ROM_CODENAME ROM_AUTHOR
 
 DEBUG_BUILD=false
 
@@ -176,6 +179,33 @@ layers+=(
     "$OBJECTIVE"
     "$PROJECT_DIR"
 )
+
+# Add maxregnerOS layers
+MAXREGNER_UI_DIR="$ASTROROM/astro/maxregner_ui"
+MAXREGNER_ANIMATIONS_DIR="$ASTROROM/astro/maxregner_animations"
+MAXREGNER_SETTINGS_DIR="$ASTROROM/astro/maxregner_settings"
+MAXREGNER_RESOURCES_DIR="$ASTROROM/astro/maxregner_resources"
+
+# Add maxregnerOS components to build layers
+if [[ -d "$MAXREGNER_UI_DIR" ]]; then
+    layers+=("$MAXREGNER_UI_DIR")
+    LOG_INFO "Added maxregnerOS UI layer"
+fi
+
+if [[ -d "$MAXREGNER_ANIMATIONS_DIR" ]]; then
+    layers+=("$MAXREGNER_ANIMATIONS_DIR")
+    LOG_INFO "Added maxregnerOS Animations layer"
+fi
+
+if [[ -d "$MAXREGNER_SETTINGS_DIR" ]]; then
+    layers+=("$MAXREGNER_SETTINGS_DIR")
+    LOG_INFO "Added maxregnerOS Settings layer"
+fi
+
+if [[ -d "$MAXREGNER_RESOURCES_DIR" ]]; then
+    layers+=("$MAXREGNER_RESOURCES_DIR")
+    LOG_INFO "Added maxregnerOS Resources layer"
+fi
 
 
     for layer in "${layers[@]}"; do
@@ -386,6 +416,3 @@ done
 
 
 _BUILD_ROM
-
-
-
